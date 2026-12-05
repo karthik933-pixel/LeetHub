@@ -11,13 +11,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/karthik933-pixel/LeetHub/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/karthik933-pixel/LeetHub/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Greedy
 |  |
 | ------- |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/karthik933-pixel/LeetHub/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/karthik933-pixel/LeetHub/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sorting
 |  |
 | ------- |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/karthik933-pixel/LeetHub/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/karthik933-pixel/LeetHub/tree/master/3727-maximum-alternating-sum-of-squares) |
+## Two Pointers
+|  |
+| ------- |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/karthik933-pixel/LeetHub/tree/master/2410-maximum-matching-of-players-with-trainers) |
 <!---LeetCode Topics End-->
