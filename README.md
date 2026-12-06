@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/karthik933-pixel/LeetHub/tree/master/0728-self-dividing-numbers) |
 | [0887-super-egg-drop](https://github.com/karthik933-pixel/LeetHub/tree/master/0887-super-egg-drop) |
 | [1037-valid-boomerang](https://github.com/karthik933-pixel/LeetHub/tree/master/1037-valid-boomerang) |
+| [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/karthik933-pixel/LeetHub/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 ## Array
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0887-super-egg-drop](https://github.com/karthik933-pixel/LeetHub/tree/master/0887-super-egg-drop) |
+| [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/karthik933-pixel/LeetHub/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 ## Geometry
 |  |
 | ------- |
