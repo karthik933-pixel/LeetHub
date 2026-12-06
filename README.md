@@ -9,9 +9,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/karthik933-pixel/LeetHub/tree/master/0507-perfect-number) |
 | [0728-self-dividing-numbers](https://github.com/karthik933-pixel/LeetHub/tree/master/0728-self-dividing-numbers) |
 | [0887-super-egg-drop](https://github.com/karthik933-pixel/LeetHub/tree/master/0887-super-egg-drop) |
+| [1037-valid-boomerang](https://github.com/karthik933-pixel/LeetHub/tree/master/1037-valid-boomerang) |
 ## Array
 |  |
 | ------- |
+| [1037-valid-boomerang](https://github.com/karthik933-pixel/LeetHub/tree/master/1037-valid-boomerang) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/karthik933-pixel/LeetHub/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/karthik933-pixel/LeetHub/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Greedy
@@ -36,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0887-super-egg-drop](https://github.com/karthik933-pixel/LeetHub/tree/master/0887-super-egg-drop) |
+## Geometry
+|  |
+| ------- |
+| [1037-valid-boomerang](https://github.com/karthik933-pixel/LeetHub/tree/master/1037-valid-boomerang) |
 <!---LeetCode Topics End-->
