@@ -54,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/karthik933-pixel/LeetHub/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## String
+|  |
+| ------- |
+| [2278-percentage-of-letter-in-string](https://github.com/karthik933-pixel/LeetHub/tree/master/2278-percentage-of-letter-in-string) |
 <!---LeetCode Topics End-->
