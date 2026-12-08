@@ -60,5 +60,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0796-rotate-string](https://github.com/karthik933-pixel/LeetHub/tree/master/0796-rotate-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/karthik933-pixel/LeetHub/tree/master/2278-percentage-of-letter-in-string) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/karthik933-pixel/LeetHub/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
