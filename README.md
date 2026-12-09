@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/karthik933-pixel/LeetHub/tree/master/0292-nim-game) |
 | [0507-perfect-number](https://github.com/karthik933-pixel/LeetHub/tree/master/0507-perfect-number) |
 | [0728-self-dividing-numbers](https://github.com/karthik933-pixel/LeetHub/tree/master/0728-self-dividing-numbers) |
 | [0887-super-egg-drop](https://github.com/karthik933-pixel/LeetHub/tree/master/0887-super-egg-drop) |
@@ -73,4 +74,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/karthik933-pixel/LeetHub/tree/master/0796-rotate-string) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/karthik933-pixel/LeetHub/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/karthik933-pixel/LeetHub/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/karthik933-pixel/LeetHub/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/karthik933-pixel/LeetHub/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/karthik933-pixel/LeetHub/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
