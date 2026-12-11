@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/karthik933-pixel/LeetHub/tree/master/0535-encode-and-decode-tinyurl) |
 | [0804-unique-morse-code-words](https://github.com/karthik933-pixel/LeetHub/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/karthik933-pixel/LeetHub/tree/master/0819-most-common-word) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/karthik933-pixel/LeetHub/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/karthik933-pixel/LeetHub/tree/master/0535-encode-and-decode-tinyurl) |
 | [0796-rotate-string](https://github.com/karthik933-pixel/LeetHub/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/karthik933-pixel/LeetHub/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/karthik933-pixel/LeetHub/tree/master/0819-most-common-word) |
@@ -96,4 +98,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/karthik933-pixel/LeetHub/tree/master/0292-nim-game) |
+## Design
+|  |
+| ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/karthik933-pixel/LeetHub/tree/master/0535-encode-and-decode-tinyurl) |
+## Hash Function
+|  |
+| ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/karthik933-pixel/LeetHub/tree/master/0535-encode-and-decode-tinyurl) |
 <!---LeetCode Topics End-->
