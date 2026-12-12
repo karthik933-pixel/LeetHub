@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/karthik933-pixel/LeetHub/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/karthik933-pixel/LeetHub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0540-single-element-in-a-sorted-array](https://github.com/karthik933-pixel/LeetHub/tree/master/0540-single-element-in-a-sorted-array) |
 | [0804-unique-morse-code-words](https://github.com/karthik933-pixel/LeetHub/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/karthik933-pixel/LeetHub/tree/master/0819-most-common-word) |
@@ -40,11 +41,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/karthik933-pixel/LeetHub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/karthik933-pixel/LeetHub/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Binary Search
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/karthik933-pixel/LeetHub/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/karthik933-pixel/LeetHub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0540-single-element-in-a-sorted-array](https://github.com/karthik933-pixel/LeetHub/tree/master/0540-single-element-in-a-sorted-array) |
 | [0887-super-egg-drop](https://github.com/karthik933-pixel/LeetHub/tree/master/0887-super-egg-drop) |
 ## Dynamic Programming
