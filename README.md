@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/karthik933-pixel/LeetHub/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/karthik933-pixel/LeetHub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0238-product-of-array-except-self](https://github.com/karthik933-pixel/LeetHub/tree/master/0238-product-of-array-except-self) |
 | [0540-single-element-in-a-sorted-array](https://github.com/karthik933-pixel/LeetHub/tree/master/0540-single-element-in-a-sorted-array) |
 | [0804-unique-morse-code-words](https://github.com/karthik933-pixel/LeetHub/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/karthik933-pixel/LeetHub/tree/master/0819-most-common-word) |
@@ -134,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/karthik933-pixel/LeetHub/tree/master/0973-k-closest-points-to-origin) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/karthik933-pixel/LeetHub/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
