@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0887-super-egg-drop](https://github.com/karthik933-pixel/LeetHub/tree/master/0887-super-egg-drop) |
 | [0973-k-closest-points-to-origin](https://github.com/karthik933-pixel/LeetHub/tree/master/0973-k-closest-points-to-origin) |
 | [1037-valid-boomerang](https://github.com/karthik933-pixel/LeetHub/tree/master/1037-valid-boomerang) |
+| [1227-airplane-seat-assignment-probability](https://github.com/karthik933-pixel/LeetHub/tree/master/1227-airplane-seat-assignment-probability) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/karthik933-pixel/LeetHub/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 ## Array
 |  |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0887-super-egg-drop](https://github.com/karthik933-pixel/LeetHub/tree/master/0887-super-egg-drop) |
+| [1227-airplane-seat-assignment-probability](https://github.com/karthik933-pixel/LeetHub/tree/master/1227-airplane-seat-assignment-probability) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/karthik933-pixel/LeetHub/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 ## Geometry
 |  |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/karthik933-pixel/LeetHub/tree/master/0292-nim-game) |
+| [1227-airplane-seat-assignment-probability](https://github.com/karthik933-pixel/LeetHub/tree/master/1227-airplane-seat-assignment-probability) |
 ## Minimax
 |  |
 | ------- |
@@ -142,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/karthik933-pixel/LeetHub/tree/master/0238-product-of-array-except-self) |
+## Probability and Statistics
+|  |
+| ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/karthik933-pixel/LeetHub/tree/master/1227-airplane-seat-assignment-probability) |
 <!---LeetCode Topics End-->
