@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1037-valid-boomerang](https://github.com/karthik933-pixel/LeetHub/tree/master/1037-valid-boomerang) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/karthik933-pixel/LeetHub/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/karthik933-pixel/LeetHub/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/karthik933-pixel/LeetHub/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/karthik933-pixel/LeetHub/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/karthik933-pixel/LeetHub/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/karthik933-pixel/LeetHub/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/karthik933-pixel/LeetHub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/karthik933-pixel/LeetHub/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/karthik933-pixel/LeetHub/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Binary Search
 |  |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/karthik933-pixel/LeetHub/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/karthik933-pixel/LeetHub/tree/master/0819-most-common-word) |
 | [1844-replace-all-digits-with-characters](https://github.com/karthik933-pixel/LeetHub/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/karthik933-pixel/LeetHub/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2278-percentage-of-letter-in-string](https://github.com/karthik933-pixel/LeetHub/tree/master/2278-percentage-of-letter-in-string) |
 ## String Matching
 |  |
