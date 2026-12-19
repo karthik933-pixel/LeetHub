@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1037-valid-boomerang](https://github.com/karthik933-pixel/LeetHub/tree/master/1037-valid-boomerang) |
 | [1227-airplane-seat-assignment-probability](https://github.com/karthik933-pixel/LeetHub/tree/master/1227-airplane-seat-assignment-probability) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/karthik933-pixel/LeetHub/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
+| [2485-find-the-pivot-integer](https://github.com/karthik933-pixel/LeetHub/tree/master/2485-find-the-pivot-integer) |
 ## Array
 |  |
 | ------- |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/karthik933-pixel/LeetHub/tree/master/0238-product-of-array-except-self) |
+| [2485-find-the-pivot-integer](https://github.com/karthik933-pixel/LeetHub/tree/master/2485-find-the-pivot-integer) |
 ## Probability and Statistics
 |  |
 | ------- |
