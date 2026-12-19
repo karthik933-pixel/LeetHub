@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/karthik933-pixel/LeetHub/tree/master/0973-k-closest-points-to-origin) |
 | [1037-valid-boomerang](https://github.com/karthik933-pixel/LeetHub/tree/master/1037-valid-boomerang) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/karthik933-pixel/LeetHub/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/karthik933-pixel/LeetHub/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/karthik933-pixel/LeetHub/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/karthik933-pixel/LeetHub/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/karthik933-pixel/LeetHub/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/karthik933-pixel/LeetHub/tree/master/0973-k-closest-points-to-origin) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/karthik933-pixel/LeetHub/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/karthik933-pixel/LeetHub/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/karthik933-pixel/LeetHub/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/karthik933-pixel/LeetHub/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/karthik933-pixel/LeetHub/tree/master/2410-maximum-matching-of-players-with-trainers) |
