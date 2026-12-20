@@ -157,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1227-airplane-seat-assignment-probability](https://github.com/karthik933-pixel/LeetHub/tree/master/1227-airplane-seat-assignment-probability) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/karthik933-pixel/LeetHub/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
