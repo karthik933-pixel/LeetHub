@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/karthik933-pixel/LeetHub/tree/master/0009-palindrome-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/karthik933-pixel/LeetHub/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0292-nim-game](https://github.com/karthik933-pixel/LeetHub/tree/master/0292-nim-game) |
 | [0507-perfect-number](https://github.com/karthik933-pixel/LeetHub/tree/master/0507-perfect-number) |
 | [0728-self-dividing-numbers](https://github.com/karthik933-pixel/LeetHub/tree/master/0728-self-dividing-numbers) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/karthik933-pixel/LeetHub/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/karthik933-pixel/LeetHub/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/karthik933-pixel/LeetHub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0238-product-of-array-except-self](https://github.com/karthik933-pixel/LeetHub/tree/master/0238-product-of-array-except-self) |
@@ -166,4 +168,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0183-customers-who-never-order](https://github.com/karthik933-pixel/LeetHub/tree/master/0183-customers-who-never-order) |
 | [0584-find-customer-referee](https://github.com/karthik933-pixel/LeetHub/tree/master/0584-find-customer-referee) |
 | [0620-not-boring-movies](https://github.com/karthik933-pixel/LeetHub/tree/master/0620-not-boring-movies) |
+## Stack
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/karthik933-pixel/LeetHub/tree/master/0150-evaluate-reverse-polish-notation) |
 <!---LeetCode Topics End-->
