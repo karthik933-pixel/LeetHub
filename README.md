@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1227-airplane-seat-assignment-probability](https://github.com/karthik933-pixel/LeetHub/tree/master/1227-airplane-seat-assignment-probability) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/karthik933-pixel/LeetHub/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [2485-find-the-pivot-integer](https://github.com/karthik933-pixel/LeetHub/tree/master/2485-find-the-pivot-integer) |
+| [3894-traffic-signal-color](https://github.com/karthik933-pixel/LeetHub/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/karthik933-pixel/LeetHub/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/karthik933-pixel/LeetHub/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2278-percentage-of-letter-in-string](https://github.com/karthik933-pixel/LeetHub/tree/master/2278-percentage-of-letter-in-string) |
+| [3894-traffic-signal-color](https://github.com/karthik933-pixel/LeetHub/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -179,4 +181,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/karthik933-pixel/LeetHub/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/karthik933-pixel/LeetHub/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
